@@ -1,0 +1,5 @@
+ body{ background: radial-gradient( circle at 50% 50%, #9e0404, #12006c ); 
+color: rgb(226, 247, 154);
+margin: 0 auto; padding: 20% auto; text-align: center;
+font-family: math;
+}

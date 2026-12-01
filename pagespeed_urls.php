@@ -1,0 +1,27 @@
+<?php
+
+$pagespeed_urls = [
+    'https://alsimrah.com/' => 'https://alsimrah.com/wp-content/uploads/2024/08/alsimrah-logo-small@4x-1.png',
+    'https://www.arada.com/en/' => 'https://aradawebcontent.blob.core.windows.net/arada-com/2022/06/arada-logo.svg',
+    'https://www.aradafoundation.org/en/' => 'https://aradafoundation.org/wp-content/uploads/2026/08/arada-logo.svg',
+    'https://www.boostjuice.ae/en/' => 'https://aradawebcontent.blob.core.windows.net/boostjuice-ae-2024/2024/08/logo.svg',
+    'https://everwell.ae/' => 'https://aradafoundation.org/wp-content/uploads/2026/08/arada-logo.svg',
+    'https://fitcodeclub.com/' => 'https://fitcodeclub.com/wp-content/uploads/2024/08/fitcode-logo_3-1.png',
+    'https://fitnglam.ae/' => 'https://fitnglam.ae/wp-content/uploads/2022/06/FNG-logo-014123.png',
+    'https://formative.me/' => 'https://formative.me/wp-content/uploads/2025/11/logo_fitcode.png',
+    'https://wellfit.me/en/' => 'https://aradawebcontent.blob.core.windows.net/wellfit-me/2021/12/black-logo.svg',
+    'https://manbat.ae/' => 'https://manbat.ae/wp-content/themes/organio/assets/images/logo-mobile.png',
+    'https://visitzad.com/en/' => 'https://aradawebcontent.blob.core.windows.net/visitzad-com/2022/06/logo.svg',
+    'https://kbw-ventures.com/' => 'https://aradawebcontent.blob.core.windows.net/kbw-ventures/2023/07/KBW-Logo.svg',
+    'https://www.nestcampus.com/' => 'https://www.nestcampus.com/wp-content/uploads/2025/01/Nest-LogoWhite-1.svg',
+    'https://shajar.ae/en/' => 'https://aradawebcontent.blob.core.windows.net/shajar-ae/2025/03/shajar-logo.webp',
+    'https://theplatformstudios.com/' => 'https://theplatformstudios.com/wp-content/uploads/2025/10/cropped-cropped-Untitled-design-192x192.png',
+    'https://ngp-solutions.com/en/' => 'https://aradawebcontent.blob.core.windows.net/ngp-solutions-com/2025/04/ngp-logo.webp',
+    'https://hungrywolves.me/en/' => 'https://aradawebcontent.blob.core.windows.net/hungrywolves-ae/2024/05/logo-v2.png',
+    'https://raimondi.com/en/' => 'https://aradawebcontent.blob.core.windows.net/raimondi-co/2022/05/logo.png',
+    'https://aradabrand.com/' => 'https://aradawebcontent.blob.core.windows.net/arada-com/2022/06/arada-logo.svg',
+    'https://baitelowal.com/en/' => 'https://baitelowal.com/wp-content/uploads/2025/02/baitelowal-logo.svg',
+    'https://nest-hotel.com/' => 'https://image-tc.galaxy.tf/wisvg-9my4vn4yswzl4zp3w37cmui3u/nest-hotel-logo.svg?width=500',
+    'https://khaledbinalwaleed.com/en/' => 'https://khaledbinalwaleed.com/wp-content/uploads/2025/01/kbw-logo-2025.svg',
+    'https://yallabikes.com/en/' => 'https://aradawebcontent.blob.core.windows.net/yallawheels-com/2023/09/logo.svg',
+];

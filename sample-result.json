@@ -1,0 +1,1 @@
+{ "meta": { "credits_used": 1, "credits_left": 24 }, "data": { "type": "test", "attributes": { "state": "queued", "location": "1", "source": "api", "created": 1757655721, "browser": "3" }, "id": "27IkbFFC" }, "links": { "self": "https://gtmetrix.com/api/2.0/tests/27IkbFFC" } }
